@@ -1,0 +1,98 @@
+/* Layout helpers for the demo page */
+.container {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* CreditCard */
+.credit-card {
+  position: relative;
+  border-radius: 14px;
+  padding: 22px 26px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 8px 22px rgba(0,0,0,.08);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.cc-logo {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  width: 72px;
+  height: auto;
+  opacity: .95;
+}
+
+.cc-number {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-variant-numeric: tabular-nums;
+  margin: 8px 0 18px;
+}
+
+.cc-dots {
+  letter-spacing: 6px;
+  font-size: 32px;
+  line-height: 1;
+}
+
+.cc-last4 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.cc-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 18px;
+  opacity: .95;
+}
+
+.cc-meta {
+  margin-bottom: 8px;
+}
+
+.cc-bank {
+  font-weight: 600;
+}
+
+.cc-owner {
+  font-size: 18px;
+  opacity: .95;
+}
+
+/* BoxColor */
+.box-color {
+  height: 170px;
+  border: 2px solid #222;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-size: clamp(22px, 3.5vw, 42px);
+  line-height: 1.25;
+  margin: 18px 0;
+  box-shadow: 0 6px 14px rgba(0,0,0,.06);
+}
+
+/* Greetings */
+.greetings {
+  border: 2px solid #222;
+  border-radius: 6px;
+  padding: 14px 16px;
+  font-size: clamp(20px, 2.2vw, 34px);
+  margin: 14px 0;
+}
